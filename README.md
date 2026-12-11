@@ -1,25 +1,16 @@
-# 🎈 Blank app template
+# Steam Game Finder
 
-A simple Streamlit app template for you to modify!
+Steam Game Finder helps players find games by genre and budget. It ranks matching games by positive review percentage and lets users compare two games side by side. A game needs at least 100 reviews to appear in the ranking.
 
-[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://blank-app-template.streamlit.app/)
+## How to run
 
-### How to run it on your own machine
+Open a terminal in the project folder and run:
 
-Prerequisite: install `uv` if you don't already have it.
-
+```bash
+python -m pip install streamlit pandas
+python -m streamlit run streamlit_app.py
 ```
-$ curl -LsSf https://astral.sh/uv/install.sh | sh
-```
 
-1. Sync the dependencies
+## Data source
 
-   ```
-   $ uv sync
-   ```
-
-2. Run the app
-
-   ```
-   $ uv run streamlit run streamlit_app.py
-   ```
+The app uses `steam.csv` from [Steam Store Games](https://www.kaggle.com/datasets/nikdavis/steam-store-games) by Nik Davis, licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The data was collected in 2019. Prices are shown in British pounds.
